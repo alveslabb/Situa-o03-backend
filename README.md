@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Gestão de Consumo de Energia
 
 ## Descrição
@@ -50,3 +51,64 @@ Utilizar o Insomnia ou Postman para testar as rotas da API.
 
 ## Autor
 Victor Alves
+=======
+# Situação 03 – Energia
+
+## Contextualização
+
+O SESI precisa de um sistema para registrar equipamentos ou locais e monitorar o consumo energético, identificando possíveis desperdícios.
+
+## Modelo DER
+
+![DER Energia](der_energia.png)
+
+## Funcionalidades
+
+### Usuários
+- Cadastrar usuários.
+- Listar usuários.
+- Alterar usuários.
+- Excluir usuários.
+
+### Consumo
+- Cadastrar consumo.
+- Listar consumos.
+- Alterar consumo.
+- Excluir consumo.
+
+### Outras funcionalidades
+- Login.
+- Resumo.
+
+## Prints do Projeto
+
+### Login
+![Login](docs/login.png)
+
+### Cadastro de Usuários
+![Cadastrar usuários](/docs/cadastrar_usuarios.png)
+
+### Listagem de Usuários
+![Listar usuários](docs/listar_usuarios.png)
+
+### Alteração de Usuários
+![Alterar usuários](docs/alterar_usuarios.png)
+
+### Exclusão de Usuários
+![Excluir usuários](docs/excluir_usuarios.png)
+
+### Cadastro de Consumo
+![Cadastrar consumo](docs/cadastrar_consumo.png)
+
+### Listagem de Consumos
+![Listar consumos](docs/listar_consumos.png)
+
+### Alteração de Consumo
+![Alterar consumo](docs/alterar_consumo.png)
+
+### Exclusão de Consumo
+![Excluir consumo](docs/excluir_consumo.png)
+
+### Resumo
+![Resumo](docs/resumo.png)
+>>>>>>> 3992df2 (upp2)
